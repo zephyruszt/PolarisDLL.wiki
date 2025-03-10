@@ -8,4 +8,4 @@ That is the question this page aims to answer.
 4. Wait for the program to open Microsoft Edge and begin installing a .ZIP file.
 5. Once it is done with that, unzip the file and paste it into whatever folder your broken game is located in. IMPORTANT: It must be the folder with the .EXE file in it. Check out this article if you don't know how to find it.
 
-### You have just used DLLlib!
+**You have just used DLLlib!**
