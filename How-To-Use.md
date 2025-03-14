@@ -63,7 +63,9 @@ That is the question this page aims to answer.
 
 ***
 <br ><br ><br ><br ><br ><br ><br ><br ><br ><br ><br ><br ><br >
+
 #Can my device run PolarisDLL?
+
 System Requirements:
 Windows 10/11 64-bit
 (You don't need Administrator privileges to use this)
