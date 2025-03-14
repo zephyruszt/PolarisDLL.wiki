@@ -61,3 +61,26 @@ That is the question this page aims to answer.
 
 ![Screenshot 2025-03-10 111651](https://github.com/user-attachments/assets/e7ca92e6-6808-40ae-8b6d-e74b86fbd80e)
 
+***
+<br ><br ><br ><br ><br ><br ><br ><br ><br ><br ><br ><br ><br >
+#Can my device run PolarisDLL?
+System Requirements:
+Windows 10/11 64-bit
+(You don't need Administrator privileges to use this)
+This app was tested on:
+
+Average Device:
+CPU: AMD Ryzen 5 7600U
+GPU: AMD Radeon Integrated Graphics
+RAM: 16GB
+User Group: Administrator
+Internet: WiFi, unfiltered
+BitLocker: Off
+
+Restricted Device:
+CPU: Intel N200
+GPU: Intel UHD Graphics
+RAM: 8GB
+User Group: Non-Administrator
+Internet: WiFi, filtered
+BitLocker: Encrypted
