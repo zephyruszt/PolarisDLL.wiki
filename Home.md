@@ -1,11 +1,5 @@
 # Welcome to the PolarisDLL wiki! 
-PolarisDLL is a library of DLLs for:
-DirectX 9
-DirectX 11
-DirectX 12
-VCRedist
-Microsoft XNA
-Kernel/bugfix
+PolarisDLL is a collection of commonly used packages needed for many apps (View the list [here](zephyrgddp.github.io/PolarisDLL/))
 
 It has recently been updated to run with UI instead of being run from the command line.
 It is useful if you are trying to run a game but it throws an error about a missing DLL or that DirectX is not installed.
