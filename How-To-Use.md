@@ -66,10 +66,10 @@ That is the question this page aims to answer.
 
 # Can my device run PolarisDLL?
 
-System Requirements:
-Windows 10/11 64-bit
-(You don't need Administrator privileges to use this)
-This app was tested on:
+System Requirements: <br >
+Windows 10/11 64-bit <br >
+(You don't need Administrator privileges to use this) <br >
+This app was tested on: <br >
 
 Average Device: <br >
 CPU: AMD Ryzen 5 7600U <br >
