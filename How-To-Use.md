@@ -71,18 +71,18 @@ Windows 10/11 64-bit
 (You don't need Administrator privileges to use this)
 This app was tested on:
 
-Average Device:
-CPU: AMD Ryzen 5 7600U
-GPU: AMD Radeon Integrated Graphics
-RAM: 16GB
-User Group: Administrator
-Internet: WiFi, unfiltered
-BitLocker: Off
+Average Device: <br >
+CPU: AMD Ryzen 5 7600U <br >
+GPU: AMD Radeon Integrated Graphics <br >
+RAM: 16GB <br >
+User Group: Administrator <br >
+Internet: WiFi, unfiltered <br >
+BitLocker: Off <br >
 
-Restricted Device:
-CPU: Intel N200
-GPU: Intel UHD Graphics
-RAM: 8GB
-User Group: Non-Administrator
-Internet: WiFi, filtered
-BitLocker: Encrypted
+Restricted Device: <br >
+CPU: Intel N200 <br >
+GPU: Intel UHD Graphics <br >
+RAM: 8GB <br >
+User Group: Non-Administrator <br >
+Internet: WiFi, filtered <br >
+BitLocker: Encrypted <br >
